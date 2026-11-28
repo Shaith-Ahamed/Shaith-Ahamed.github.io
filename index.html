@@ -263,8 +263,8 @@ footer{background:var(--ink);color:#8796AF;font-size:14px;padding:0 0 32px}
 /* about: calm, one-time motion */
 @media (min-width:861px){.about-h{position:sticky;top:100px;align-self:start}}
 .about-h{padding-bottom:14px}
-.about-h::after{content:"";display:block;height:3px;width:64px;margin-top:16px;border-radius:2px;background:linear-gradient(90deg,var(--link),var(--pass));transform:scaleX(0);transform-origin:left;transition:transform .9s cubic-bezier(.2,.8,.2,1) .3s}
-.about-h.in::after{transform:scaleX(1)}
+.about-h::after,.uh::after{content:"";display:block;height:3px;width:64px;margin-top:16px;border-radius:2px;background:linear-gradient(90deg,var(--link),var(--pass));transform:scaleX(0);transform-origin:left;transition:transform .9s cubic-bezier(.2,.8,.2,1) .3s}
+.about-h.in::after,.in .uh::after,.uh.in::after{transform:scaleX(1)}
 .js .about-lead,.js .about-2{filter:blur(4px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.8,.2,1),filter 1s ease}
 .js .about-lead.in,.js .about-2.in{filter:none}
 .js .about-2{transition-delay:.15s}
@@ -282,7 +282,7 @@ mark.hl{background:linear-gradient(transparent 62%,rgba(29,91,216,.16) 62%) no-r
 .about-cards div:nth-child(1)::before{transition-delay:.5s}.about-cards div:nth-child(2)::before{transition-delay:.62s}.about-cards div:nth-child(3)::before{transition-delay:.74s}
 .js .about-cards.in div:hover{transform:translateY(-4px);transition-delay:0s}
 .js .about-cards{transform:none}
-@media (prefers-reduced-motion:reduce){.js .about-cards div,.js .about-lead,.js .about-2{opacity:1 !important;transform:none !important;filter:none !important}mark.hl{background-size:100% 100%}.about-h::after,.about-cards div::before{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.js .about-cards div,.js .about-lead,.js .about-2{opacity:1 !important;transform:none !important;filter:none !important}mark.hl{background-size:100% 100%}.about-h::after,.uh::after,.about-cards div::before{transform:scaleX(1)}}
 </style>
 </head>
 <body>
@@ -345,7 +345,7 @@ mark.hl{background:linear-gradient(transparent 62%,rgba(29,91,216,.16) 62%) no-r
     <div class="wrap">
       <div class="rv sec-intro">
         <div>
-          <h2 id="projH">Projects</h2>
+          <h2 id="projH" class="uh">Projects</h2>
         </div>
         <div class="filters" role="group" aria-label="Filter projects">
           <button type="button" data-f="all" aria-pressed="true">All</button>
@@ -483,7 +483,7 @@ mark.hl{background:linear-gradient(transparent 62%,rgba(29,91,216,.16) 62%) no-r
     <div class="wrap">
       <div class="rv sec-intro">
         <div>
-          <h2 id="netH">Network labs</h2>
+          <h2 id="netH" class="uh">Network labs</h2>
           <p>Topologies I designed, configured and tested in Cisco Packet Tracer.</p>
         </div>
         <a class="btn ghost" href="assets/shaith_networks.pdf" download>Networking CV (PDF)</a>
@@ -511,7 +511,7 @@ mark.hl{background:linear-gradient(transparent 62%,rgba(29,91,216,.16) 62%) no-r
   <!-- SKILLS -->
   <section id="skills" aria-labelledby="skH">
     <div class="wrap">
-      <div class="rv sec-intro"><div><h2 id="skH">Skills</h2></div></div>
+      <div class="rv sec-intro"><div><h2 id="skH" class="uh">Skills</h2></div></div>
       <dl class="rv skills">
         <dt>DevOps and cloud</dt><dd><span>Jenkins</span><span>Docker</span><span>Terraform</span><span>Ansible</span><span>Groovy</span><span>AWS</span><span>CI/CD pipelines</span></dd>
         <dt>Web development</dt><dd><span>React.js</span><span>Node.js</span><span>Express.js</span><span>Spring Boot</span><span>HTML</span><span>CSS</span><span>Tailwind CSS</span></dd>
@@ -529,7 +529,7 @@ mark.hl{background:linear-gradient(transparent 62%,rgba(29,91,216,.16) 62%) no-r
   <section id="education" aria-labelledby="edH">
     <div class="wrap two">
       <div>
-        <h2 id="edH" style="margin-bottom:30px">Education and achievements</h2>
+        <h2 id="edH" class="rv uh" style="margin-bottom:30px">Education and achievements</h2>
         <ol class="rv tl" reversed>
           <li class="rv now"><time>Industrial training</time><h3>24-week internship, Airella (Pvt) Ltd</h3><p>Completed industrial internship, applying engineering concepts to real-world projects.</p></li>
           <li class="rv"><time>Sept 2025</time><h3>2nd runner-up, Code Night</h3><p>Organised by the Electrical and Information Engineering Society, University of Ruhuna. <a href="https://drive.google.com/file/d/1BJDkhjRnf1CQ4ZSvklWu7t0mdDgEKwOZ/view" target="_blank" rel="noopener">Certificate</a></p></li>
