@@ -245,7 +245,6 @@ footer{background:var(--ink);color:#8796AF;font-size:14px;padding:0 0 32px}
 .tl{border-left:0;position:relative}
 .tl::before{content:"";position:absolute;left:0;top:0;width:2px;height:100%;background:var(--line)}
 .tl::after{content:"";position:absolute;left:0;top:0;width:2px;height:var(--tlp,0%);background:var(--ink);transition:height .1s linear}
-.tl-dot{position:absolute;left:1px;top:var(--tlp,0%);width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:var(--pass);z-index:2;box-shadow:0 0 0 5px rgba(31,157,106,.2);animation:ping 2s ease-out infinite;transition:top .1s linear}
 .tl li::before{transition:background .35s,border-color .35s,transform .35s;z-index:1}
 .tl li.passed::before{background:var(--ink);transform:scale(1.1)}
 .tl li.now::before{background:var(--paper);border-color:var(--ink)}
@@ -534,7 +533,7 @@ mark.hl{background:linear-gradient(transparent 62%,rgba(29,91,216,.16) 62%) no-r
     <div class="wrap two">
       <div>
         <h2 id="edH" class="rv uh" style="margin-bottom:30px">Education and achievements</h2>
-        <ol class="rv tl" reversed><span class="tl-dot" aria-hidden="true"></span>
+        <ol class="rv tl" reversed>
           <li class="rv now"><time>Industrial training</time><h3>24-week internship, Airella (Pvt) Ltd</h3><p>Completed industrial internship, applying engineering concepts to real-world projects.</p></li>
           <li class="rv"><time>Sept 2025</time><h3>2nd runner-up, Code Night</h3><p>Organised by the Electrical and Information Engineering Society, University of Ruhuna. <a href="https://drive.google.com/file/d/1BJDkhjRnf1CQ4ZSvklWu7t0mdDgEKwOZ/view" target="_blank" rel="noopener">Certificate</a></p></li>
           <li class="rv"><time>June 2025</time><h3>Participant, RedCypher 2.0</h3><p>Organised by the IEEE Computer Society, University of Ruhuna. <a href="https://www.linkedin.com/feed/update/urn:li:activity:7345523487261827072/" target="_blank" rel="noopener">LinkedIn post</a></p></li>
