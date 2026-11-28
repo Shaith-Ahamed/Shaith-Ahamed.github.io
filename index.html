@@ -286,6 +286,12 @@ mark.hl{background:linear-gradient(transparent 62%,rgba(29,91,216,.16) 62%) no-r
 .js .about-cards.in div:hover{transform:translateY(-4px);transition-delay:0s}
 .js .about-cards{transform:none}
 @media (prefers-reduced-motion:reduce){.js .about-cards div,.js .about-lead,.js .about-2{opacity:1 !important;transform:none !important;filter:none !important}mark.hl{background-size:100% 100%}.about-h::after,.uh::after,.about-cards div::before{transform:scaleX(1)}}
+.open-pill{display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:600;color:#fff;background:rgba(31,157,106,.18);border:1px solid rgba(31,157,106,.5);padding:6px 14px;border-radius:999px;margin-bottom:20px}
+.open-pill .dot{animation:ping 2s ease-out infinite}
+.contact .contact-meta{font:400 15px var(--body);color:#A9B6CB;margin-top:26px}
+.contact .contact-meta a{color:#A9B6CB;text-decoration:none}
+.contact .contact-meta a:hover{color:#fff}
+.contact p.rv{max-width:56ch;font:400 clamp(19px,2.2vw,23px)/1.55 var(--body);color:#E6ECF5}
 </style>
 </head>
 <body>
@@ -557,13 +563,15 @@ mark.hl{background:linear-gradient(transparent 62%,rgba(29,91,216,.16) 62%) no-r
   <!-- CONTACT -->
   <section class="contact" id="contact" aria-label="Contact">
     <div class="wrap">
-      <p>Email is the fastest way to reach me. I usually reply within a day.</p>
-      <div class="ctas">
-        <a class="btn primary" href="mailto:shaith1208@gmail.com?subject=Internship%20opportunity">Email shaith1208@gmail.com</a>
-        <a class="btn ghost" href="tel:+94768707241">Call +94 76 870 7241</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/r-shaith-ahamed-5273b1240/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn ghost" href="https://github.com/Shaith-Ahamed" target="_blank" rel="noopener">GitHub</a>
+      <span class="open-pill rv"><span class="dot" aria-hidden="true"></span>Open to opportunities</span>
+      <p class="rv">I'm looking for my first role in software engineering, AI/ML or networking, as a trainee, an associate engineer, or a project where I can learn and contribute. If you think I'd be a good fit for your team, I'd love to hear from you.</p>
+      <div class="ctas rv">
+        <a class="btn primary" href="mailto:shaith1208@gmail.com?subject=Job%20opportunity">Email me</a>
+        <a class="btn ghost" href="assets/CV_Shaith_Ahamed.pdf" download>Download my CV</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/r-shaith-ahamed-5273b1240/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/Shaith-Ahamed" target="_blank" rel="noopener">See my GitHub</a>
       </div>
+      <p class="contact-meta">shaith1208@gmail.com &nbsp;|&nbsp; <a href="tel:+94768707241">+94 76 870 7241</a> &nbsp;|&nbsp; Sri Lanka</p>
     </div>
   </section>
 </main>
