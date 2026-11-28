@@ -161,7 +161,7 @@ section{padding:88px 0 0}
 /* contact */
 .contact{margin:96px 0 0;background:var(--ink);color:#E6ECF5;padding:72px 0}
 .contact h2{color:#fff;max-width:18ch}
-.contact p{color:#B9C5D8;font-size:18px;margin-top:16px}
+.contact p{color:#E6ECF5;font-size:clamp(22px,3vw,30px);font-family:var(--display);font-weight:700;margin:0}
 .contact .btn.primary{background:#fff;color:var(--ink);border-color:#fff}
 .contact .btn.ghost{color:#fff;border-color:#55698C}
 .contact .ctas{margin-top:28px}
@@ -293,7 +293,7 @@ footer{background:var(--ink);color:#8796AF;font-size:14px;padding:0 0 32px}
 
     <div class="rv facts">
       <div><strong><span class="count" data-to="3.58" data-dec="2">0.00</span> / 4.00</strong><span>Current OGPA, third year</span></div>
-      <div><strong><span class="count" data-to="5" data-dec="0">0</span> built projects</strong><span>Web, mobile, DevOps and a client system</span></div>
+      <div><strong><span class="count" data-to="4" data-dec="0">0</span> built projects</strong><span>Web, mobile and DevOps</span></div>
       <div><strong>2nd runner-up</strong><span>Code Night 2025, University of Ruhuna</span></div>
       <div><strong>English, Tamil, Sinhala</strong><span>Fluent, native, intermediate</span></div>
     </div>
@@ -338,30 +338,6 @@ footer{background:var(--ink);color:#8796AF;font-size:14px;padding:0 0 32px}
               <li><span class="n">3</span><div><b>Docker image built and pushed</b><span>Stored in Docker Hub</span></div></li>
               <li><span class="n">4</span><div><b>AWS resources created</b><span>Terraform</span></div></li>
               <li><span class="n">5</span><div><b>App deployed and running</b><span>Ansible pulls the image onto the servers</span></div></li>
-            </ol>
-          </div>
-        </article>
-
-        <article class="rv case" data-k="web devops">
-          <div>
-            <div class="kind"><span class="tag client">Client project</span><span class="tag">Full stack</span></div>
-            <h3>Ambulance Hire Management System</h3>
-            <p>A booking and management system built for St John Ambulance Jaffna, so their team can handle ambulance hire requests in one place instead of by phone and paper.</p>
-            <ul class="did">
-              <li>Built the web frontend and a Node.js / Express backend with a MongoDB Atlas database</li>
-              <li>Packaged frontend and backend with Docker and installed them on the client's own PC</li>
-              <li>Published it on the client's domain through a Cloudflare Tunnel, with no open ports</li>
-              <li>Set up remote deployment from my machine over Tailscale and SSH</li>
-            </ul>
-            <div class="stack"><span>Node.js</span><span>Express.js</span><span>MongoDB Atlas</span><span>Docker</span><span>Cloudflare Tunnel</span><span>Tailscale</span></div>
-          </div>
-          <div class="flow">
-            <div class="flow-title">How it's deployed</div>
-            <ol>
-              <li><span class="n">1</span><div><b>Visitor opens the client's domain</b><span>Served through Cloudflare</span></div></li>
-              <li><span class="n">2</span><div><b>Cloudflare Tunnel</b><span>Routes traffic securely to the client PC</span></div></li>
-              <li><span class="n">3</span><div><b>Docker containers</b><span>Frontend and Express API</span></div></li>
-              <li><span class="n">4</span><div><b>MongoDB Atlas</b><span>Managed cloud database</span></div></li>
             </ol>
           </div>
         </article>
@@ -476,7 +452,7 @@ footer{background:var(--ink);color:#8796AF;font-size:14px;padding:0 0 32px}
     <div class="wrap">
       <div class="rv sec-intro"><div><h2 id="skH">Skills</h2></div></div>
       <dl class="rv skills">
-        <dt>DevOps and cloud</dt><dd><span>Jenkins</span><span>Docker</span><span>Terraform</span><span>Ansible</span><span>Groovy</span><span>AWS</span><span>CI/CD pipelines</span><span>Cloudflare Tunnel</span></dd>
+        <dt>DevOps and cloud</dt><dd><span>Jenkins</span><span>Docker</span><span>Terraform</span><span>Ansible</span><span>Groovy</span><span>AWS</span><span>CI/CD pipelines</span></dd>
         <dt>Web development</dt><dd><span>React.js</span><span>Node.js</span><span>Express.js</span><span>Spring Boot</span><span>HTML</span><span>CSS</span><span>Tailwind CSS</span></dd>
         <dt>Languages</dt><dd><span>Java</span><span>JavaScript</span><span>Python</span><span>C#</span><span>C</span><span>C++</span><span>Dart</span></dd>
         <dt>Mobile</dt><dd><span>Flutter</span><span>Firebase</span></dd>
@@ -514,9 +490,8 @@ footer{background:var(--ink);color:#8796AF;font-size:14px;padding:0 0 32px}
   </section>
 
   <!-- CONTACT -->
-  <section class="contact" id="contact" aria-labelledby="ctH">
+  <section class="contact" id="contact" aria-label="Contact">
     <div class="wrap">
-      <h2 id="ctH" class="rv">I'm available for a 24-week internship.</h2>
       <p>Email is the fastest way to reach me. I usually reply within a day.</p>
       <div class="ctas">
         <a class="btn primary" href="mailto:shaith1208@gmail.com?subject=Internship%20opportunity">Email shaith1208@gmail.com</a>
