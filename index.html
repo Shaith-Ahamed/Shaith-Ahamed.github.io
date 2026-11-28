@@ -59,7 +59,7 @@ nav a:hover{color:var(--ink)}
 .btn:hover{transform:translateY(-1px)}
 
 /* pipeline — the one memorable thing */
-.pipe{margin-top:56px;background:var(--ink);color:#E6ECF5;border-radius:14px;padding:26px 26px 22px}
+.pipe{margin-top:0;background:var(--ink);color:#E6ECF5;border-radius:14px;padding:26px 26px 22px}
 .pipe-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:20px}
 .pipe-head strong{font:700 17px var(--display);color:#fff}
 .pipe-head span{font-size:14px;color:#A9B6CB}
@@ -189,8 +189,8 @@ footer{background:var(--ink);color:#8796AF;font-size:14px;padding:0 0 32px}
 .ctas .btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px -10px rgba(19,35,63,.5)}
 .btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .6s}
 .btn:hover::after{left:130%}
-.hero .ctas,.hero .typer,.pipe{opacity:0;animation:fadeUp .8s ease forwards}
-.hero .typer{animation-delay:.55s}.hero .ctas{animation-delay:.75s}.pipe{animation-delay:.95s}
+.hero .ctas,.hero .typer{opacity:0;animation:fadeUp .8s ease forwards}
+.hero .typer{animation-delay:.55s}.hero .ctas{animation-delay:.75s}
 @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 .pipe{position:relative;overflow:hidden}
 .pipe::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.06) 50%,transparent 70%);background-size:250% 100%;animation:sheen 4s linear infinite}
@@ -239,8 +239,9 @@ footer{background:var(--ink);color:#8796AF;font-size:14px;padding:0 0 32px}
 .contact{padding-bottom:96px}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none !important;transition:none !important}
-  .js .rv,.js .flow li,.js .skills dd span,.name .ch,.hero .ctas,.hero .typer,.pipe{opacity:1 !important;transform:none !important}
+  .js .rv,.js .flow li,.js .skills dd span,.name .ch,.hero .ctas,.hero .typer{opacity:1 !important;transform:none !important}
 }
+.pipe.in-case{grid-column:1/-1;margin:4px 0 0}
 </style>
 </head>
 <body>
@@ -271,25 +272,6 @@ footer{background:var(--ink);color:#8796AF;font-size:14px;padding:0 0 32px}
       <a class="btn ghost" href="assets/CV_Shaith_Ahamed.pdf" download>Download CV (PDF)</a>
       <a class="btn ghost" href="https://github.com/Shaith-Ahamed" target="_blank" rel="noopener">GitHub</a>
     </div>
-
-    <figure class="pipe" aria-labelledby="pipeCap">
-      <div class="pipe-head">
-        <strong id="pipeCap">The pipeline from my DevOps project</strong>
-        <span>Every push runs these stages before the site goes live on AWS</span>
-      </div>
-      <ol class="stages" id="stages">
-        <li class="stage"><div class="bar"><i></i></div><div class="name"><b></b>Checkout</div><div class="tool">GitHub, Jenkins</div></li>
-        <li class="stage"><div class="bar"><i></i></div><div class="name"><b></b>Code quality</div><div class="tool">SonarQube Cloud</div></li>
-        <li class="stage"><div class="bar"><i></i></div><div class="name"><b></b>Build image</div><div class="tool">Docker</div></li>
-        <li class="stage"><div class="bar"><i></i></div><div class="name"><b></b>Push</div><div class="tool">Docker Hub</div></li>
-        <li class="stage"><div class="bar"><i></i></div><div class="name"><b></b>Provision</div><div class="tool">Terraform on AWS</div></li>
-        <li class="stage"><div class="bar"><i></i></div><div class="name"><b></b>Deploy</div><div class="tool">Ansible</div></li>
-      </ol>
-      <div class="pipe-foot">
-        <span><span id="pipeResult" aria-live="polite">Running</span> <button type="button" class="replay" id="replay">Run again</button></span>
-        <a href="https://github.com/Shaith-Ahamed/devops_cicd" target="_blank" rel="noopener">Read the pipeline code on GitHub</a>
-      </div>
-    </figure>
 
     <div class="rv facts">
       <div><strong><span class="count" data-to="3.58" data-dec="2">0.00</span> / 4.00</strong><span>Current OGPA, third year</span></div>
@@ -340,6 +322,26 @@ footer{background:var(--ink);color:#8796AF;font-size:14px;padding:0 0 32px}
               <li><span class="n">5</span><div><b>App deployed and running</b><span>Ansible pulls the image onto the servers</span></div></li>
             </ol>
           </div>
+        
+
+    <figure class="pipe in-case" aria-labelledby="pipeCap">
+      <div class="pipe-head">
+        <strong id="pipeCap">Pipeline run</strong>
+        <span>Every push runs these stages before the site goes live on AWS</span>
+      </div>
+      <ol class="stages" id="stages">
+        <li class="stage"><div class="bar"><i></i></div><div class="name"><b></b>Checkout</div><div class="tool">GitHub, Jenkins</div></li>
+        <li class="stage"><div class="bar"><i></i></div><div class="name"><b></b>Code quality</div><div class="tool">SonarQube Cloud</div></li>
+        <li class="stage"><div class="bar"><i></i></div><div class="name"><b></b>Build image</div><div class="tool">Docker</div></li>
+        <li class="stage"><div class="bar"><i></i></div><div class="name"><b></b>Push</div><div class="tool">Docker Hub</div></li>
+        <li class="stage"><div class="bar"><i></i></div><div class="name"><b></b>Provision</div><div class="tool">Terraform on AWS</div></li>
+        <li class="stage"><div class="bar"><i></i></div><div class="name"><b></b>Deploy</div><div class="tool">Ansible</div></li>
+      </ol>
+      <div class="pipe-foot">
+        <span><span id="pipeResult" aria-live="polite">Running</span> <button type="button" class="replay" id="replay">Run again</button></span>
+        <a href="https://github.com/Shaith-Ahamed/devops_cicd" target="_blank" rel="noopener">Read the pipeline code on GitHub</a>
+      </div>
+    </figure>
         </article>
 
         <article class="rv case" data-k="web">
@@ -525,7 +527,8 @@ footer{background:var(--ink);color:#8796AF;font-size:14px;padding:0 0 32px}
     timer=setTimeout(step,delay);
   }
   btn.addEventListener('click',function(){run(150)});
-  run(1500);
+  reset();out.textContent='Waiting';
+  new IntersectionObserver(function(e,o){if(e[0].isIntersecting){o.disconnect();run(500);}},{threshold:.5}).observe(document.querySelector('.pipe'));
 })();
 (function(){
   var btns=document.querySelectorAll('.filters button'),cases=document.querySelectorAll('.case');
